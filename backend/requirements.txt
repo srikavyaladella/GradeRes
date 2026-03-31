@@ -1,0 +1,9 @@
+flask
+flask-cors
+spacy
+PyPDF2
+python-docx
+requests
+openai
+transformers
+torch

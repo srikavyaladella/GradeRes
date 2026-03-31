@@ -1,0 +1,5 @@
+My name is Kavya.
+I am a computer science student skilled in Python and AI.
+I have worked on data analysis and NLP projects.
+Software Engineer | Jan 2018 - Jun 2021
+Senior Developer | Jul 2021 - Present

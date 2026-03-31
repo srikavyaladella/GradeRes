@@ -1,0 +1,250 @@
+/* ---------- General App Styling ---------- */
+.app-container {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #e0e7ff, #f9fafb);
+  min-height: 100vh;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.title {
+  color: #2a2a72;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+/* ---------- Upload Section ---------- */
+.upload-section {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  margin: 0 auto 40px;
+  width: 80%;
+  max-width: 600px;
+}
+
+.file-input {
+  margin-bottom: 15px;
+}
+
+/* ---------- Custom Upload Buttons ---------- */
+.custom-upload {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #e0e7ff, #ede9fe);
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 2px dashed #8b5cf6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-upload:hover {
+  background: linear-gradient(90deg, #c7d2fe, #ddd6fe);
+  transform: scale(1.03);
+}
+
+.custom-upload input {
+  flex: 1;
+  margin-left: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.upload-icon {
+  font-size: 20px;
+  color: #6d28d9;
+}
+
+/* ---------- Analyze Button ---------- */
+.analyze-btn {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.analyze-btn:hover {
+  background: linear-gradient(90deg, #7c3aed, #4f46e5);
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+/* ---------- Result Card ---------- */
+.result-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 0 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.result-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Circular Score Meter ---------- */
+.score-circle {
+  width: 180px;
+  height: 180px;
+  margin: 25px auto;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+/* ---------- Skills Section ---------- */
+.skills-section {
+  margin-top: 25px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.skill-tag {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.skill-tag.matched {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.skill-tag.missing {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ---------- Suggestions Section ---------- */
+.suggestions {
+  margin-top: 25px;
+}
+
+.suggestions ul {
+  list-style: disc;
+  text-align: left;
+  margin: 10px 0 0 40px;
+}
+
+.suggestions li {
+  margin: 6px 0;
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.spin {
+  animation: spin 1.2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* === ANIMATIONS & VISUAL FX === */
+
+/* Smooth slide-up animation for the result card */
+.slide-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: slideUp 1s ease forwards;
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth background fade transition */
+.app-container {
+  transition: background 1s ease-in-out;
+}
+
+/* === PULSING GLOW AROUND SCORE CIRCLE === */
+.score-circle {
+  width: 160px;
+  height: 160px;
+  margin: 1.5rem auto;
+  position: relative;
+  animation: pulse 2s infinite;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Dynamic glow colors — controlled by background color logic in App.js */
+.app-container[style*="#991b1b"] .score-circle {
+  box-shadow: 0 0 30px rgba(153, 27, 27, 0.8);
+  animation: pulseRed 2s infinite;
+}
+
+.app-container[style*="#92400e"] .score-circle {
+  box-shadow: 0 0 30px rgba(146, 64, 14, 0.8);
+  animation: pulseOrange 2s infinite;
+}
+
+.app-container[style*="#065f46"] .score-circle {
+  box-shadow: 0 0 30px rgba(6, 95, 70, 0.8);
+  animation: pulseGreen 2s infinite;
+}
+
+/* === PULSE KEYFRAMES === */
+@keyframes pulseRed {
+  0%, 100% { box-shadow: 0 0 25px rgba(153, 27, 27, 0.6); }
+  50% { box-shadow: 0 0 45px rgba(153, 27, 27, 1); }
+}
+
+@keyframes pulseOrange {
+  0%, 100% { box-shadow: 0 0 25px rgba(146, 64, 14, 0.6); }
+  50% { box-shadow: 0 0 45px rgba(146, 64, 14, 1); }
+}
+
+@keyframes pulseGreen {
+  0%, 100% { box-shadow: 0 0 25px rgba(6, 95, 70, 0.6); }
+  50% { box-shadow: 0 0 45px rgba(6, 95, 70, 1); }
+}
+
+

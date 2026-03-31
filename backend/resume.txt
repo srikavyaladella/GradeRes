@@ -1,0 +1,3 @@
+My name is Kavya.
+I am a computer science student skilled in Python and AI.
+I have worked on data analysis and NLP projects.
